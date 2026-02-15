@@ -1,0 +1,12 @@
+
+> notepad@0.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 86 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+9:00:04 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+9:01:09 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+9:01:46 am [vite] hmr update /src/App.tsx, /src/index.css

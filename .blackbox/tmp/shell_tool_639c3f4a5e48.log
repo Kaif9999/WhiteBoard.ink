@@ -1,0 +1,895 @@
+
+> whiteboard@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 94 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+10:13:12 pm [vite] Internal server error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kaif9999/Codes/notepad/src/main.tsx:3:16
+  2  |  import React from "react";
+  3  |  import ReactDOM from "react-dom/client";
+  4  |  import App from "./App.tsx";
+     |                   ^
+  5  |  import "./index.css";
+  6  |  ReactDOM.createRoot(document.getElementById("root")).render(
+      at TransformPluginContext._formatError (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+10:13:12 pm [vite] Pre-transform error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+10:13:12 pm [vite] Pre-transform error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+10:13:12 pm [vite] Pre-transform error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+10:13:16 pm [vite] Pre-transform error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+10:13:16 pm [vite] Internal server error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kaif9999/Codes/notepad/src/main.tsx:3:16
+  2  |  import React from "react";
+  3  |  import ReactDOM from "react-dom/client";
+  4  |  import App from "./App.tsx";
+     |                   ^
+  5  |  import "./index.css";
+  6  |  ReactDOM.createRoot(document.getElementById("root")).render(
+      at TransformPluginContext._formatError (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+10:13:16 pm [vite] Pre-transform error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+10:13:16 pm [vite] Pre-transform error: Failed to resolve import "./App.tsx" from "src/main.tsx". Does the file exist?
+10:15:42 pm [vite] page reload src/App.tsx
+10:15:42 pm [vite] Pre-transform error: Failed to resolve import "./components/SplashScreen" from "src/App.tsx". Does the file exist?
+10:15:42 pm [vite] Internal server error: Failed to resolve import "./components/SplashScreen" from "src/App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:6:29
+  21 |  import { PropertiesPanel } from "./components/PropertiesPanel";
+  22 |  import { Canvas } from "./components/Canvas";
+  23 |  import { SplashScreen } from "./components/SplashScreen";
+     |                                ^
+  24 |  import {
+  25 |    Undo2,
+      at TransformPluginContext._formatError (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+10:15:46 pm [vite] page reload src/App.tsx
+10:15:46 pm [vite] Pre-transform error: Failed to resolve import "./components/SplashScreen" from "src/App.tsx". Does the file exist?
+10:15:46 pm [vite] Internal server error: Failed to resolve import "./components/SplashScreen" from "src/App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:6:29
+  21 |  import { PropertiesPanel } from "./components/PropertiesPanel";
+  22 |  import { Canvas } from "./components/Canvas";
+  23 |  import { SplashScreen } from "./components/SplashScreen";
+     |                                ^
+  24 |  import {
+  25 |    Undo2,
+      at TransformPluginContext._formatError (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+10:16:07 pm [vite] page reload src/App.tsx
+10:16:07 pm [vite] Pre-transform error: Failed to resolve import "./components/SplashScreen" from "src/App.tsx". Does the file exist?
+10:16:07 pm [vite] Internal server error: Failed to resolve import "./components/SplashScreen" from "src/App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:6:29
+  21 |  import { PropertiesPanel } from "./components/PropertiesPanel";
+  22 |  import { Canvas } from "./components/Canvas";
+  23 |  import { SplashScreen } from "./components/SplashScreen";
+     |                                ^
+  24 |  import {
+  25 |    Undo2,
+      at TransformPluginContext._formatError (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/kaif9999/Codes/notepad/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+10:16:55 pm [vite] page reload src/components/SplashScreen.tsx
+10:22:58 pm [vite] hmr update /src/components/SplashScreen.tsx, /src/index.css
+10:22:58 pm [vite] hmr invalidate /src/components/SplashScreen.tsx Could not Fast Refresh (export removed)
+10:22:58 pm [vite] hmr update /src/index.css, /src/App.tsx
+10:24:04 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:24:11 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:24:34 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:27:21 pm [vite] hmr update /src/App.tsx, /src/index.css
+10:27:44 pm [vite] hmr update /src/App.tsx, /src/index.css
+10:32:15 pm [vite] hmr update /src/components/SplashScreen.tsx, /src/index.css
+10:38:15 pm [vite] hmr update /src/components/SplashScreen.tsx, /src/index.css
+10:38:52 pm [vite] page reload index.html
+10:53:44 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+10:55:07 pm [vite] hmr update /src/components/PropertiesPanel.tsx, /src/index.css
+10:59:22 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:01:38 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:02:07 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:02:48 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:03:01 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:03:13 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:04:37 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:04:37 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:06:01 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:06:01 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:06:05 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:06:56 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:06:56 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:06:56 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:07:42 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:07:42 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:07:42 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:08:00 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:08:00 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:08:01 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:08:26 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:08:26 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:08:27 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:08:36 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:08:36 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:08:36 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:09:22 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:09:22 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+11:09:23 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/App.tsx: Constructors in/after an Optional Chain are not allowed. (300:48)
+
+  298 |       }
+  299 |       
+> 300 |       const pattern = new (window as any).fabric?.Pattern({
+      |                                                 ^
+  301 |         source: patternCanvas,
+  302 |         repeat: 'repeat',
+  303 |       });
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/App.tsx:300:48
+  298|        }
+  299|        
+  300|        const pattern = new (window as any).fabric?.Pattern({
+     |                                                  ^
+  301|          source: patternCanvas,
+  302|          repeat: 'repeat',
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11111:14)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseNoCallExpr (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11275:17)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11757:25)
+      at TypeScriptParserMixin.parseNewCallee (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9276:11)
+      at TypeScriptParserMixin.parseNew (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11745:10)
+      at TypeScriptParserMixin.parseNewOrNewTarget (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11742:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11348:21)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseVar (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13384:91)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13230:10)
+      at TypeScriptParserMixin.parseVarStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9408:31)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12851:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12858:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementOrSloppyAnnexBFunctionDeclaration (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12757:17)
+      at TypeScriptParserMixin.parseIfStatement (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13130:28)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12796:21)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+11:13:24 pm [vite] hmr update /src/App.tsx, /src/index.css
+11:13:25 pm [vite] Pre-transform error: /Users/kaif9999/Codes/notepad/src/components/Canvas.tsx: Unexpected token (300:3)
+
+  298 |       canvas.selection = false;
+  299 |     }
+> 300 |   }, [tool, style]);
+      |    ^
+  301 |
+  302 |   // Mouse handlers for drawing shapes
+  303 |   useEffect(() => {
+11:13:25 pm [vite] Internal server error: /Users/kaif9999/Codes/notepad/src/components/Canvas.tsx: Unexpected token (300:3)
+
+  298 |       canvas.selection = false;
+  299 |     }
+> 300 |   }, [tool, style]);
+      |    ^
+  301 |
+  302 |   // Mouse handlers for drawing shapes
+  303 |   useEffect(() => {
+  Plugin: vite:react-babel
+  File: /Users/kaif9999/Codes/notepad/src/components/Canvas.tsx:300:3
+  298|        canvas.selection = false;
+  299|      }
+  300|    }, [tool, style]);
+     |     ^
+  301|  
+  302|    // Mouse handlers for drawing shapes
+      at constructor (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.unexpected (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:6619:16)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11442:22)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10784:23)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12421:16)
+      at TypeScriptParserMixin.parseExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10780:17)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12895:23)
+      at TypeScriptParserMixin.parseStatementContent (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseStatementListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12747:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13316:61)
+      at TypeScriptParserMixin.parseBlockBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseBlock (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:13297:10)
+      at TypeScriptParserMixin.parseFunctionBody (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12100:24)
+      at TypeScriptParserMixin.parseArrowExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12075:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11687:12)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11331:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9786:20)
+      at /Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12493:17)
+      at TypeScriptParserMixin.parseExprListItem (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:12175:18)
+      at TypeScriptParserMixin.parseCallExpressionArguments (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11252:22)
+      at TypeScriptParserMixin.parseCoverCallAndAsyncArrowHead (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11186:29)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11120:19)
+      at TypeScriptParserMixin.parseSubscript (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:9272:18)
+      at TypeScriptParserMixin.parseSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11094:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/kaif9999/Codes/notepad/node_modules/@babel/parser/lib/index.js:11085:17)
+11:14:30 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:14:58 pm [vite] hmr update /src/index.css, /src/App.tsx
+11:18:17 pm [vite] hmr update /src/index.css, /src/App.tsx
+11:18:17 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+11:19:30 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:20:08 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+11:20:17 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+11:20:37 pm [vite] hmr update /src/index.css, /src/App.tsx
+11:20:53 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+11:25:16 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css

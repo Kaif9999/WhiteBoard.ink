@@ -1,0 +1,62 @@
+
+> notepad@0.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 98 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+9:57:11 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+9:58:30 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+9:59:13 am [vite] hmr update /src/App.tsx, /src/index.css
+9:59:19 am [vite] hmr update /src/App.tsx, /src/index.css
+9:59:52 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:00:21 am [vite] hmr update /src/App.tsx, /src/index.css
+10:08:08 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:08:47 am [vite] hmr update /src/App.tsx, /src/index.css, /src/components/PropertiesPanel.tsx
+10:09:22 am [vite] hmr update /src/components/PropertiesPanel.tsx, /src/index.css
+10:09:35 am [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+10:09:46 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:10:19 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:17:56 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:18:11 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:18:19 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:18:25 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:47:28 am [vite] hmr update /src/components/PropertiesPanel.tsx, /src/index.css
+10:49:24 am [vite] hmr update /src/components/PropertiesPanel.tsx, /src/index.css
+10:49:32 am [vite] hmr update /src/components/PropertiesPanel.tsx, /src/index.css
+10:51:32 am [vite] hmr update /src/App.tsx, /src/index.css, /src/components/PropertiesPanel.tsx
+10:51:54 am [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+10:52:19 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:52:29 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:52:52 am [vite] hmr update /src/App.tsx, /src/index.css
+10:56:36 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:57:35 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:57:54 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:58:06 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+10:58:46 am [vite] hmr update /src/App.tsx, /src/index.css
+10:58:59 am [vite] hmr update /src/App.tsx, /src/index.css
+10:59:16 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:05:00 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:05:15 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:05:40 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:09:34 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:09:50 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:10:06 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:10:47 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:14:43 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:15:33 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:15:46 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:22:47 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:22:56 am [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:32:04 am [vite] hmr update /src/App.tsx, /src/index.css
+11:32:20 am [vite] hmr update /src/App.tsx, /src/index.css
+11:32:38 am [vite] hmr update /src/App.tsx, /src/index.css
+11:33:12 am [vite] hmr update /src/App.tsx, /src/index.css
+11:33:45 am [vite] hmr update /src/App.tsx, /src/index.css
+11:33:53 am [vite] hmr update /src/App.tsx, /src/index.css
+11:34:15 am [vite] page reload index.html
+11:34:28 am [vite] hmr update /src/App.tsx, /src/index.css
+11:35:11 am [vite] vite.config.ts changed, restarting server...
+11:35:11 am [vite] server restarted.
