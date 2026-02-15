@@ -480,6 +480,7 @@ function App() {
         activeTool={tool} 
         onToolChange={handleToolChange}
         onToolSelect={() => sounds.playToolSelect()}
+        isDarkMode={isDarkMode}
       />
       
       {/* Properties Panel */}

@@ -16,6 +16,7 @@ interface ToolbarProps {
   activeTool: Tool;
   onToolChange: (tool: Tool) => void;
   onToolSelect?: () => void;
+  isDarkMode?: boolean;
 }
 
 const tools: { id: Tool; icon: React.ReactNode; label: string; shortcut: string }[] = [
@@ -49,7 +50,7 @@ function Tooltip({ label, shortcut, position }: { label: string; shortcut: strin
   );
 }
 
-export function Toolbar({ activeTool, onToolChange, onToolSelect }: ToolbarProps) {
+export function Toolbar({ activeTool, onToolChange, onToolSelect, isDarkMode = false }: ToolbarProps) {
 
   const handleToolClick = (tool: Tool) => {
     onToolSelect?.();
@@ -58,7 +59,11 @@ export function Toolbar({ activeTool, onToolChange, onToolSelect }: ToolbarProps
 
   return (
     <div className="fixed left-4 top-1/2 -translate-y-1/2 z-50">
-      <div className="bg-white/90 backdrop-blur-xl rounded-2xl shadow-xl border border-gray-200/50 p-1.5 flex flex-col gap-0.5">
+      <div className={`backdrop-blur-xl rounded-2xl shadow-xl p-1.5 flex flex-col gap-0.5 ${
+        isDarkMode 
+          ? 'bg-slate-800/90 border border-slate-700' 
+          : 'bg-white/90 border border-gray-200/50'
+      }`}>
         {tools.map((tool) => (
           <div
             key={tool.id}
@@ -69,8 +74,12 @@ export function Toolbar({ activeTool, onToolChange, onToolSelect }: ToolbarProps
               className={`
                 p-2.5 rounded-xl transition-all duration-150
                 ${activeTool === tool.id 
-                  ? 'bg-gray-800 text-white shadow-md scale-105' 
-                  : 'text-gray-600 hover:bg-gray-100 hover:scale-105'
+                  ? isDarkMode 
+                    ? 'bg-indigo-600 text-white shadow-md scale-105' 
+                    : 'bg-gray-800 text-white shadow-md scale-105'
+                  : isDarkMode
+                    ? 'text-slate-300 hover:bg-slate-700 hover:scale-105'
+                    : 'text-gray-600 hover:bg-gray-100 hover:scale-105'
                 }
               `}
               title={`${tool.label} (${tool.shortcut})`}
@@ -85,12 +94,16 @@ export function Toolbar({ activeTool, onToolChange, onToolSelect }: ToolbarProps
           </div>
         ))}
         
-        <div className="w-full h-px bg-gray-200 my-1" />
+        <div className={`w-full h-px my-1 ${isDarkMode ? 'bg-slate-700' : 'bg-gray-200'}`} />
         
         {/* Hint button */}
         <div className="group relative">
           <button
-            className="p-2.5 rounded-xl text-gray-400 hover:text-gray-600 hover:bg-gray-100 transition-all duration-150"
+            className={`p-2.5 rounded-xl transition-all duration-150 ${
+              isDarkMode 
+                ? 'text-slate-500 hover:text-slate-300 hover:bg-slate-700' 
+                : 'text-gray-400 hover:text-gray-600 hover:bg-gray-100'
+            }`}
             title="Keyboard shortcuts"
           >
             <Layers size={18} />

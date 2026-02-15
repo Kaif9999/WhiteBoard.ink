@@ -195,24 +195,6 @@ export function Canvas({
         }
       }, { passive: false });
 
-      // Space + drag panning support
-      const handleKeyDown = (e: KeyboardEvent) => {
-        if (e.code === 'Space' && !e.repeat) {
-          canvas.defaultCursor = 'grab';
-          canvas.selection = false;
-        }
-      };
-      
-      const handleKeyUp = (e: KeyboardEvent) => {
-        if (e.code === 'Space') {
-          canvas.defaultCursor = tool === 'select' ? 'default' : 'crosshair';
-          canvas.selection = tool === 'select';
-        }
-      };
-      
-      window.addEventListener('keydown', handleKeyDown);
-      window.addEventListener('keyup', handleKeyUp);
-
       // Resize canvas
       const resizeCanvas = () => {
         canvas.setDimensions({
@@ -225,8 +207,6 @@ export function Canvas({
 
       return () => {
         window.removeEventListener('resize', resizeCanvas);
-        window.removeEventListener('keydown', handleKeyDown);
-        window.removeEventListener('keyup', handleKeyUp);
         window.removeEventListener('wheel', () => {});
         canvas.dispose();
       };

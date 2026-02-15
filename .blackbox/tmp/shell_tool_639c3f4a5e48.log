@@ -893,3 +893,9 @@
 11:20:37 pm [vite] hmr update /src/index.css, /src/App.tsx
 11:20:53 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
 11:25:16 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:25:53 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:27:10 pm [vite] hmr update /src/components/Canvas.tsx, /src/index.css
+11:31:10 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+11:31:27 pm [vite] hmr update /src/components/Toolbar.tsx, /src/index.css
+11:33:11 pm [vite] hmr update /src/components/PropertiesPanel.tsx, /src/index.css
+11:33:40 pm [vite] hmr update /src/App.tsx, /src/index.css
